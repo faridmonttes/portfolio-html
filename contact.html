@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Favicon Local -->
+    <link rel="icon" type="image/webp" href="img/favicon_farid.PNG" />
+
+    <meta
+      name="description"
+      content="Ponte en contacto con Farid Montes. Envía un mensaje, consulta la ubicación o escríbeme por WhatsApp."
+    />
+
+    <!-- Optimization: Preconnect CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.6.1/css/all.css"
+      integrity="sha384-gfdkjb5BdAXd+lj+gudLWI+BXq4IuLW5IT+brZEZsLFm++aCMlF1V92rMkPaX4PP"
+      crossorigin="anonymous"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style-responsive.css" />
+
+    <title>Contacto | Farid Montes</title>
+  </head>
+
+  <body>
+    <!-- ================= HEADER & NAV ================= -->
+    <header>
+      <nav class="navbar" aria-label="Navegación principal">
+        <div class="nav-container">
+          <!-- LOGO EN IMAGEN -->
+          <div class="logo">
+            <a href="index.html" aria-label="Ir al inicio">
+              <img src="img/logo_farid_v2.PNG" alt="Logo Farid Montes" style="height: 40px; width: auto; vertical-align: middle;" />
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html">Portafolio</a></li>
+            <li><a href="about.html">Acerca de</a></li>
+            <li><a href="contact.html" class="current">Contacto</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section class="banner-header">
+        <div class="banner-header-text">
+          <h1 class="banner-title">
+            Contacto<span> Directo</span>
+          </h1>
+
+          <p>
+            ¿Tienes alguna consulta o propuesta de proyecto? Envíame un mensaje rápido por WhatsApp o llena el formulario de contacto más abajo.
+          </p>
+
+          <a
+            href="https://wa.me/573188263585"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            Escríbeme por WhatsApp
+          </a>
+        </div>
+      </section>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+      <!-- TARJETAS DE INFORMACIÓN DE CONTACTO -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="title" data-title="Escríbeme o contáctame">
+              Hablemos de tu proyecto
+            </h2>
+          </div>
+
+          <div class="card-info">
+            <article>
+              <i class="fas fa-map-marked-alt fa-3x" style="color: var(--primary-color);"></i>
+              <h4 class="line-break" style="margin-top: 10px;">Dirección</h4>
+              <p class="line-break">Calle 18A Cra 3</p>
+              <p>Montería, Córdoba</p>
+            </article>
+
+            <article>
+              <i class="fas fa-mobile-alt fa-3x" style="color: var(--primary-color);"></i>
+              <h4 class="line-break" style="margin-top: 10px;">WhatsApp</h4>
+              <p class="line-break">Oficina</p>
+              <p>+57 318 826 3585</p>
+            </article>
+
+            <article>
+              <i class="far fa-envelope fa-3x" style="color: var(--primary-color);"></i>
+              <h4 class="line-break" style="margin-top: 10px;">Correo</h4>
+              <p class="line-break">farid@plasmarpublicidad.com</p>
+              <p>comercial@plasmarpublicidad.com</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULARIO Y MAPA -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="form-map">
+            <!-- Formulario de Contacto -->
+            <div class="box-form">
+              <form action="#" method="POST">
+                <div class="input-form">
+                  <input type="text" name="nombre" placeholder="Tu Nombre" required />
+                </div>
+                <div class="input-form">
+                  <input type="email" name="email" placeholder="Tu Correo Electrónico" required />
+                </div>
+                <div class="input-form">
+                  <input type="text" name="asunto" placeholder="Asunto" required />
+                </div>
+                <div class="input-form">
+                  <textarea name="mensaje" rows="5" placeholder="Tu Mensaje..." class="input-form" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+              </form>
+            </div>
+
+            <!-- Mapa Iframe -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2025325.8836595856!2d-77.04457439873235!3d7.496726743007086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e5a2f37e01db3ab%3A0x5a7461d449ca2274!2sPlasmar%20Publicidad!5e0!3m2!1ses!2sco!4v1784754133392!5m2!1ses!2sco"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                title="Ubicación en Google Maps"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <hr />
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="main-footer">
+      <div class="container">
+        <p>Portafolio 2026 &copy; Todos los derechos reservados</p>
+
+        <ul class="footer-social">
+          <li>
+            <a href="#" aria-label="Visitar perfil de Facebook">
+              <i class="fab fa-facebook-square" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Visitar canal de YouTube">
+              <i class="fab fa-youtube" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Visitar perfil de Instagram">
+              <i class="fab fa-instagram" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
